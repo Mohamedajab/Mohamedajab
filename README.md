@@ -2,84 +2,43 @@
   <img src="assets/banner.svg" alt="Mohamed A. Ali — software engineering, backend systems and web applications" width="100%">
 </p>
 
-I build backend services and web applications, mainly with **Python, SQL, TypeScript, java and C#**.
-My projects explore what happens when requests overlap, a service goes down, or a payment is retried.
-I also work with **Java and Spring Boot** for transactional applications.
+<p align="center">
+  <strong>I build software that handles retries, outages and concurrent requests.</strong>
+</p>
 
-**Looking for graduate, junior and internship opportunities in software engineering.**
+<p align="center">
+  <a href="https://mohamedajab.com">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohamed-aj/">LinkedIn</a> ·
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AMohamedajab+is%3Amerged+-user%3AMohamedajab">70 merged upstream PRs</a>
+</p>
 
-[Portfolio](https://mohamedajab.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/mohamed-aj/) &nbsp; / &nbsp; [Accepted contributions](https://github.com/pulls?q=is%3Apr+author%3AMohamedajab+is%3Amerged+-user%3AMohamedajab)
+Open to graduate, junior and internship roles in software engineering.
 
-**Try the demos:** [RelayForge](https://relayforge-demo.vercel.app) · [Pressroom](https://pressroom-demo-mohamedajab.vercel.app/demo/) · [Backstop](https://backstop.backstop.workers.dev) · [ClearLedger](https://clearledger-demo.backstop.workers.dev)
+## Systems you can try
 
-## Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><code>Backend engineering</code></p>
-<h3><a href="https://github.com/Mohamedajab/relayforge">RelayForge</a></h3>
-<p><strong>Webhook delivery through receiver failures.</strong></p>
-<p>Stores events, signs webhook requests and retries failed deliveries. Expiring leases let another worker recover abandoned jobs.</p>
-<p><small>The live demo runs the actual Python worker through lease recovery and two receiver failures using a temporary SQLite database.</small></p>
-<p>Python · FastAPI · PostgreSQL · Docker</p>
-<p><a href="https://relayforge-demo.vercel.app">Run recovery demo</a> · <a href="https://github.com/Mohamedajab/relayforge">Code</a> · <a href="https://github.com/Mohamedajab/relayforge/blob/main/docs/public-demo.md">Demo method</a></p>
-</td>
-<td width="50%" valign="top">
-<p><code>Full stack development</code></p>
-<h3><a href="https://github.com/Mohamedajab/pressroom">Pressroom</a></h3>
-<p><strong>Write, review, approve. Keep unfinished edits private.</strong></p>
-<p>A publishing workspace with author/editor roles, revision history and a REST API. Public pages serve the approved version while the next draft stays private.</p>
-<p>Python · Django · PostgreSQL · Playwright</p>
-<p><a href="https://pressroom-demo-mohamedajab.vercel.app/demo/">Live demo — no signup</a> · <a href="https://github.com/Mohamedajab/pressroom">Code</a> · <a href="https://github.com/Mohamedajab/pressroom/blob/main/tests/test_concurrency.py">Edit-conflict tests</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><code>Cloud and platform</code></p>
-<h3><a href="https://github.com/Mohamedajab/backstop">Backstop</a></h3>
-<p><strong>One origin fetch. Many waiting requests.</strong></p>
-<p>A public JSON cache that shares concurrent origin fetches and serves recent cached content during slow responses or outages. Includes repeatable concurrency and outage experiments.</p>
-<p>TypeScript · Cloudflare Workers · Durable Objects</p>
-<p><a href="https://backstop.backstop.workers.dev">Live demo</a> · <a href="https://github.com/Mohamedajab/backstop">Code</a> · <a href="https://github.com/Mohamedajab/backstop/blob/main/docs/benchmarks/README.md">Benchmark method and results</a></p>
-</td>
-<td width="50%" valign="top">
-<p><code>Java and transactional systems</code></p>
-<h3><a href="https://github.com/Mohamedajab/clearledger">ClearLedger</a></h3>
-<p><strong>A retried transfer should not become a second payment.</strong></p>
-<p>A React operations console and Java API for account transfers. Each transfer commits balances, journal postings and outgoing events in one PostgreSQL transaction.</p>
-<p><small>The public UI uses sample data and resets on refresh. The Java, PostgreSQL and Kafka workflow runs locally with Compose.</small></p>
-<p>Java · Spring Boot · React · PostgreSQL · Kafka</p>
-<p><a href="https://clearledger-demo.backstop.workers.dev">Live UI — sample data</a> · <a href="https://github.com/Mohamedajab/clearledger">Code</a> · <a href="https://github.com/Mohamedajab/clearledger/blob/main/docs/local-development.md">Run the authenticated backend</a></p>
-</td>
-</tr>
-</table>
-
-## Open Source Contributions (35+ Merged)
-
-Changes reviewed and merged by the projects' maintainers:
-
-| Project | My contribution | Merged PR |
+| Project | What to look for | Try it |
 | :--- | :--- | :--- |
-| **Black** | Fixed formatting of long quoted return annotations on functions with parameters; added regression tests. | [#5427](https://github.com/psf/black/pull/5427) |
-| **urllib3** | Fixed gzip cleanup raising an error that decoding had already ignored. | [#5271](https://github.com/urllib3/urllib3/pull/5271) |
-| **Sotto** | Announced search-result updates to screen readers while preserving keyboard focus. | [#509](https://github.com/getsotto/sotto/pull/509) |
-| **NASA / OpenMDAO Aviary** | Added regression coverage for alphabetical ordering of dynamic-variable metadata. | [#1320](https://github.com/OpenMDAO/Aviary/pull/1320) |
+| **[ClearLedger](https://github.com/Mohamedajab/clearledger)** · Java, Spring Boot, React, PostgreSQL, Kafka | A retried transfer returns the original payment. Balances, journal entries and the outbox event commit together. [CI passed 33 backend tests and four authenticated browser scenarios.](https://github.com/Mohamedajab/clearledger/blob/main/docs/verification.md) | [Browser demo with sample data](https://clearledger-demo.backstop.workers.dev) |
+| **[RelayForge](https://github.com/Mohamedajab/relayforge)** · Python, FastAPI, PostgreSQL | Signed webhook delivery with leased workers, backoff and dead-letter replay. The demo runs the Python worker through two receiver failures and successful recovery. [Recovery walkthrough](https://github.com/Mohamedajab/relayforge/blob/main/docs/evaluation-guide.md) | [Run the recovery demo](https://relayforge-demo.vercel.app) |
+| **[Backstop](https://github.com/Mohamedajab/backstop)** · TypeScript, Cloudflare Workers, Durable Objects | One origin fetch served 50 concurrent cold requests per run. Cached responses kept 150/150 requests available across three simulated outage batches. [Local benchmark and raw results](https://github.com/Mohamedajab/backstop/blob/main/docs/benchmarks/README.md) | [Try the outage demo](https://backstop.backstop.workers.dev) |
+| **[Pressroom](https://github.com/Mohamedajab/pressroom)** · Python, Django, PostgreSQL | Editors can review revisions privately while readers see the approved version. [Concurrency tests](https://github.com/Mohamedajab/pressroom/blob/main/tests/test_concurrency.py) | [Try the publishing workspace](https://pressroom-demo-mohamedajab.vercel.app/demo/) |
 
-## Data tools and research
+## Open source · 70 merged PRs
 
-- **[SplitCheck](https://github.com/Mohamedajab/splitcheck)** — a Python CLI for finding exact text matches and shared groups across ML dataset splits. Includes streaming checks and an algorithm/memory comparison.
-- **[MSc LLM benchmark](https://github.com/Mohamedajab/msc-llm-psychosis-benchmark)** — a completed synthetic multi-turn evaluation project with experiment tooling, annotation workflows and offline checks. Public demonstration data is separate from private study evidence.
+GitHub listed 70 merged public pull requests outside my own repositories on 7 December 2026. Here are a few across bug fixes, regression tests and accessibility.
 
-## What I work with
+| Project | What shipped |
+| :--- | :--- |
+| **Black** | Fixed wrapping of long quoted return annotations and added regression cases. [#5427](https://github.com/psf/black/pull/5427) |
+| **urllib3** | Fixed gzip cleanup so it preserves the decoder’s earlier handling of trailing data. [#5271](https://github.com/urllib3/urllib3/pull/5271) |
+| **Sotto** | Made search-result updates accessible to screen readers and added progress feedback when requesting a verification link. [#509](https://github.com/getsotto/sotto/pull/509) · [#869](https://github.com/getsotto/sotto/pull/869) |
+| **pathspec** | Added regression coverage so match results preserve the original path objects. [#187](https://github.com/cpburnz/python-pathspec/pull/187) |
+| **NASA / OpenMDAO Aviary** | Added regression coverage for alphabetical ordering of dynamic-variable metadata. [#1320](https://github.com/OpenMDAO/Aviary/pull/1320) |
 
-**Backend:** Python, FastAPI, Django, Java, Spring Boot, REST APIs<br>
-**Web:** TypeScript, JavaScript, React, HTML, CSS<br>
-**Data & delivery:** SQL, PostgreSQL, Kafka, Docker, GitHub Actions, Cloudflare Workers<br>
-**Verification:** pytest, JUnit, Playwright, database integration tests
+## Recent tools and research
 
----
-
-For a quick look, [run a delivery recovery](https://relayforge-demo.vercel.app) or [try the payments workspace](https://clearledger-demo.backstop.workers.dev).
-For the engineering details, each repository includes setup instructions and verification notes.
-To get in touch, [message me on LinkedIn](https://www.linkedin.com/in/mohamed-aj/).
+- **[RunLedger](https://github.com/Mohamedajab/runledger)** · Hash-linked JSONL experiment logs with a verification command and a documented threat model.
+- **[Service SLO Lab](https://github.com/Mohamedajab/service-slo-lab)** · Calculate availability, p95 latency and error-budget consumption from request logs.
+- **[ReliableETL](https://github.com/Mohamedajab/reliable-etl)** · Replay-safe CSV imports with rejected-row quarantine and durable run auditing.
+- **[SplitCheck](https://github.com/Mohamedajab/splitcheck)** · Detect exact text and group overlap across ML dataset splits.
+- **[MSc LLM safety benchmark](https://github.com/Mohamedajab/msc-llm-psychosis-benchmark)** · Synthetic multi-turn evaluation with reproducible experiments, annotation workflows and offline checks.
