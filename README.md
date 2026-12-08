@@ -33,6 +33,7 @@ GitHub listed 70 merged public pull requests outside my own repositories on 7 De
 | **urllib3** | Fixed gzip cleanup so it preserves the decoder’s earlier handling of trailing data. [#5271](https://github.com/urllib3/urllib3/pull/5271) |
 | **Sotto** | Made search-result updates accessible to screen readers and added progress feedback when requesting a verification link. [#509](https://github.com/getsotto/sotto/pull/509) · [#869](https://github.com/getsotto/sotto/pull/869) |
 | **pathspec** | Added regression coverage so match results preserve the original path objects. [#187](https://github.com/cpburnz/python-pathspec/pull/187) |
+| **python-json-pointer** | Added regression coverage for object keys containing literal percent escapes. [#131](https://github.com/stefankoegl/python-json-pointer/pull/131) |
 | **NASA / OpenMDAO Aviary** | Added regression coverage for alphabetical ordering of dynamic-variable metadata. [#1320](https://github.com/OpenMDAO/Aviary/pull/1320) |
 
 ## Recent tools and research
