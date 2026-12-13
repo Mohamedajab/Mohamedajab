@@ -14,6 +14,27 @@
 
 Open to graduate, junior and internship roles in software engineering.
 
+## Frostshot
+
+Turn source code and color terminal output into shareable SVG, PNG, and lossless WebP images entirely offline. Use the Rust CLI to capture a Git diff or test run, or use the library to render images from your own Rust code.
+
+```sh
+git -c color.ui=always diff | frostshot --language ansi -o diff.svg
+```
+
+[See example images](https://github.com/Mohamedajab/frostshot/tree/main/examples) · [Download Frostshot](https://github.com/Mohamedajab/frostshot/releases/tag/v0.1.0)
+
+## pretty-ms-rs
+
+Turn raw milliseconds into readable durations for logs, timers, and build output. The Rust library accepts `std::time::Duration` and exact decimal input, and the CLI can show clock notation or break time down to nanoseconds.
+
+```sh
+pretty-ms --colon 95500        # 1:35.5
+pretty-ms --sub-ms 100.400080  # 100ms 400µs 80ns
+```
+
+[See the library and CLI](https://github.com/Mohamedajab/pretty-ms-rs#readme) · [Download pretty-ms-rs](https://github.com/Mohamedajab/pretty-ms-rs/releases/tag/v0.1.0)
+
 ## Systems you can try
 
 | Project | What to look for | Try it |
